@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Java
+*.class
+out/
+target/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Secrets & OS
+.env
+.DS_Store
+Thumbs.db
